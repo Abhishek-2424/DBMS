@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS recipe_db;
+USE recipe_db;
+
+CREATE TABLE IF NOT EXISTS recipes (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  category VARCHAR(100) DEFAULT 'Uncategorized',
+  ingredients TEXT NOT NULL,
+  instructions TEXT NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

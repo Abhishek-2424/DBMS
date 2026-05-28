@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f6f2ea;
+  color: #2c2c2c;
+}
+
+header {
+  padding: 2rem 1.5rem;
+  background: #8b5e34;
+  color: #fff;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+main {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 940px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+  padding: 1.75rem;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #5a3716;
+}
+
+label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #d9c7b0;
+  border-radius: 10px;
+  padding: 0.85rem;
+  font-size: 1rem;
+  background: #fbf6f0;
+  color: #333;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1.5rem;
+  background: #c26827;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  background: #a34e21;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.secondary-button {
+  background: #7c8a82;
+  color: #fff;
+}
+
+.secondary-button:hover {
+  background: #6b776d;
+}
+
+.recipe-item {
+  border-bottom: 1px solid #ece1d6;
+  padding: 1rem 0;
+}
+
+.recipe-item:last-child {
+  border-bottom: none;
+}
+
+.recipe-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.recipe-header h3 {
+  margin: 0;
+}
+
+.recipe-meta {
+  color: #7d6043;
+  font-size: 0.95rem;
+}
+
+.recipe-body {
+  margin-top: 0.75rem;
+  line-height: 1.6;
+}
+
+.message {
+  margin-top: 1rem;
+  min-height: 1.4rem;
+}
+
+.message.success {
+  color: #14632a;
+}
+
+.message.error {
+  color: #ad1d1d;
+}

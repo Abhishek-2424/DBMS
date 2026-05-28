@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cooking Recipe DBMS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Cooking Recipe</h1>
+      <p>Store and browse your favorite recipes.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Add a New Recipe</h2>
+        <form id="recipe-form">
+          <label>
+            Recipe Name
+            <input type="text" name="name" id="name" required />
+          </label>
+          <label>
+            Category
+            <input
+              type="text"
+              name="category"
+              id="category"
+              placeholder="e.g. Dessert"
+            />
+          </label>
+          <label>
+            Ingredients
+            <textarea
+              name="ingredients"
+              id="ingredients"
+              rows="4"
+              required
+            ></textarea>
+          </label>
+          <label>
+            Instructions
+            <textarea
+              name="instructions"
+              id="instructions"
+              rows="5"
+              required
+            ></textarea>
+          </label>
+          <button type="submit">Save Recipe</button>
+        </form>
+        <div id="message" class="message"></div>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>Recipe List</h2>
+          <div class="button-group">
+            <button
+              type="button"
+              id="show-saved-button"
+              class="secondary-button"
+            >
+              Show Saved Recipes
+            </button>
+            <button
+              type="button"
+              id="clear-list-button"
+              class="secondary-button"
+            >
+              Clear List
+            </button>
+          </div>
+        </div>
+        <div id="recipe-list">
+          No recipes loaded. Click Show Saved Recipes to view stored recipes.
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
