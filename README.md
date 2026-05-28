@@ -49,6 +49,11 @@ http://localhost:4000
 - The frontend form sends recipe data to `POST /api/recipes`.
 - The backend stores recipe records in MySQL.
 - Recipe list loads from `GET /api/recipes` and displays in the browser.
+- The app now supports full CRUD:
+  - Create with `POST /api/recipes`
+  - Read with `GET /api/recipes`
+  - Update with `PUT /api/recipes/:id`
+  - Delete with `DELETE /api/recipes/:id`
 
 ## Recipe table schema
 

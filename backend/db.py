@@ -36,3 +36,15 @@ def execute_query(query, params=None, fetch_one=False):
     finally:
         cursor.close()
         connection.close()
+
+
+def execute_non_query(query, params=None):
+    connection = pool.get_connection()
+    try:
+        cursor = connection.cursor()
+        cursor.execute(query, params or [])
+        connection.commit()
+        return cursor.rowcount
+    finally:
+        cursor.close()
+        connection.close()

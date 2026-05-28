@@ -72,6 +72,42 @@ button:hover {
   background: #a34e21;
 }
 
+.hidden {
+  display: none;
+}
+
+.recipe-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.action-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  background: #efb73f;
+  color: #2c2c2c;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.action-button:hover {
+  transform: translateY(-1px);
+  background: #d99f26;
+}
+
+.delete-button {
+  background: #bb3d3d;
+  color: #fff;
+}
+
+.delete-button:hover {
+  background: #9d3232;
+}
+
 .section-header {
   display: flex;
   justify-content: space-between;
